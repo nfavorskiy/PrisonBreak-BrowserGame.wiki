@@ -19,6 +19,7 @@ To move around the map, the player can use keyboard keys like WSAD and Arrows. T
 
 ## Game Screenshots
 
+![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/Screenshot2.png)
 ![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/Screenshot1.png)
 
 ## Review Feedback
