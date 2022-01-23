@@ -14,8 +14,7 @@ To move around the map, the player can use keyboard keys like WSAD and Arrows. T
 
 ## Game Features
 
-
-## Conclusion 
+Secret room ???
 
 ## Game Screenshots
 
@@ -27,8 +26,6 @@ To move around the map, the player can use keyboard keys like WSAD and Arrows. T
 After the review presentation, we have gotten very positive feedback from the client. They told us that they liked the overall game idea and that our main character (Freddy) was cute. They wanted more interactable objects, mainly because at that time our game only consisted of the map and the player which made it look a bit boring. Since then we have added interactable monitors and doors. We have also noticed during the feedback presentation that many of our clients did not speak English very well so we proposed that we could translate the questions into dutch for a better user experience. 
 
 ### Start Page 
-
-### Starting Position and Following Rooms
 
 ### Questions Examples 
 
