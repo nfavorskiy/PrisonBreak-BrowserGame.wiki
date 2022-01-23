@@ -2,26 +2,49 @@
 
 ## Introduction
 
-The key points for this project were to develop an educational game to the audience of 10 to 12 year old kids. The educational aspect of the game is to teach kids online safety. The project group consists of four members and one of they requirements was to develop the game in TypeScript. 
+The key points for this project were to develop an educational game for the audience of 10 to 12-year-old kids. The educational aspect of the game is to teach kids online safety. The project group consists of four members and one of the requirements was to develop the game in TypeScript. 
 
 ## The Game
 
-The Game idea is top-down view Prison Break. In game players has to move around with game character Fredy The Bear from one room to another. However, in order to complete the game player has to answer the internet related questions by accesing them via terminals around the map. Questions are in English and Dutch languages.  
+The Game idea is top-down view Prison Break. In the game, the player has to move around with the character Freddy The Bear from one room to another. However, to complete the game player has to answer the internet-related questions by accessing them via terminals around the map. Questions are in English and Dutch languages.  
 
 ## Game Control
 
-In order to more around the map player can use keyboard keys like WSAD and Arrows. In order to gain access to the questions player has to press space key next to terminal. Chosing the correct answer can be done by up and down arrows, W or S keys. In order to submit the answer player has to click enter.  
+To move around the map, the player can use keyboard keys like WSAD and Arrows. To access the questions the player has to press the space key next to the terminal. Choosing the correct answer can be done by up and down arrows, W or S keys. To submit the answer, the player has to click enter.  
 
-### Game Features
+## Game Features
+
 
 ## Conclusion 
 
 ## Game Screenshots
 
+## Review Feedback
+
+After the review presentation, we have gotten very positive feedback from the client. They told us that they liked the overall game idea and that our main character (Freddy) was cute. They wanted more interactable objects, mainly because at that time our game only consisted of the map and the player which made it look a bit boring. Since then we have added interactable monitors and doors. We have also noticed during the feedback presentation that many of our clients did not speak English very well so we proposed that we could translate the questions into dutch for a better user experience. 
+
 ### Start Page 
 
-### Starting Position and Follwing Rooms
+### Starting Position and Following Rooms
 
 ### Questions Examples 
+
+1 - I’m in the middle of a chat session and someone says something really mean. Should I: 
+
+Say something mean back? 
+
+Ask them to Apologize? 
+
+Don’t respond; Tell an adult if it bothers me? 
+
+As you apparently know, you should never respond to any messages that are mean or in any way makes you feel uncomfortable. It is not your fault if you get a message like that. If you get a message like this, tell your parents right away. 
+
+2 - I'm online and I got a message from my Internet service provider asking for my password. They say they need it to fix my account. Should I give it to them? 
+
+Yes. 
+
+No. 
+
+You should never give out your Internet password to anyone (even your best friends) other than your parents. AOL and most other Internet service providers will never ask you for a password and sometimes people will pretend that they work for the Internet service provider to get your password. 
 
 ### End Page 
