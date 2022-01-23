@@ -48,3 +48,5 @@ No.
 You should never give out your Internet password to anyone (even your best friends) other than your parents. AOL and most other Internet service providers will never ask you for a password and sometimes people will pretend that they work for the Internet service provider to get your password. 
 
 ### End Page 
+
+### Class Diagram
