@@ -19,7 +19,7 @@ To move around the map, the player can use keyboard keys like WSAD and Arrows. T
 
 ## Game Screenshots
 
-
+![](https://media.gcflearnfree.org/global/gcfglobal-color.png)
 
 ## Review Feedback
 
