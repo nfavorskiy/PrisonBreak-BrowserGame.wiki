@@ -12,10 +12,6 @@ The Game idea is top-down view Prison Break. In the game, the player has to move
 
 To move around the map, the player can use keyboard keys like WSAD and Arrows. To access the questions the player has to press the space key next to the terminal. Choosing the correct answer can be done by up and down arrows, W or S keys. To submit the answer, the player has to click enter.  
 
-## Game Features
-
-Secret room ???
-
 ## Game Screenshots
 
 ![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/Screenshot2.png)
