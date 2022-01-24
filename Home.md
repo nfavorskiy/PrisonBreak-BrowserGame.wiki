@@ -46,3 +46,5 @@ You should never give out your Internet password to anyone (even your best frien
 ### End Page 
 
 ### Class Diagram
+
+![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/Prison%20Break%20Class%20Diagram.png)
