@@ -14,7 +14,7 @@ To move around the map, the player can use keyboard keys like WSAD and Arrows. T
 
 ## Game Screenshots
 
-![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/Screenshot2.png)
+![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/game.jpg)
 ![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/Screenshot1.png)
 
 ## Review Feedback
@@ -22,6 +22,8 @@ To move around the map, the player can use keyboard keys like WSAD and Arrows. T
 After the review presentation, we have gotten very positive feedback from the client. They told us that they liked the overall game idea and that our main character (Freddy) was cute. They wanted more interactable objects, mainly because at that time our game only consisted of the map and the player which made it look a bit boring. Since then we have added interactable monitors and doors. We have also noticed during the feedback presentation that many of our clients did not speak English very well so we proposed that we could translate the questions into dutch for a better user experience. 
 
 ### Start Page 
+
+![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/startScreen.png)
 
 ### Questions Examples 
 
@@ -44,6 +46,8 @@ No.
 You should never give out your Internet password to anyone (even your best friends) other than your parents. AOL and most other Internet service providers will never ask you for a password and sometimes people will pretend that they work for the Internet service provider to get your password. 
 
 ### End Page 
+
+![](https://github.com/Hypertext-Assassins-PrisonBreak/Hypertext-Assassins-PrisonBreak.github.io/blob/main/wiki_images/endScreen.jpg)
 
 ### Class Diagram
 
