@@ -10,7 +10,7 @@ The Game idea is top-down view Prison Break. In the game, the player has to move
 
 ## Game Control
 
-To move around the map, the player can use keyboard keys like WSAD and Arrows. To access the questions the player has to press the space key next to the terminal. Choosing the correct answer can be done by up and down arrows, W or S keys. To submit the answer, the player has to click enter.  
+To move around the map, the player can use keyboard keys like WSAD and Arrows. To access the questions the player has to press the space key next to the terminal. Choosing the correct answer can be done by up and down arrows, W or S keys. To submit the answer, the player has to click enter. Language can be changed from English to Ducth or otherway around at any time of the game by pressing E key. 
 
 ## Game Screenshots
 
