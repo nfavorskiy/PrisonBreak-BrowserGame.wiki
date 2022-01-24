@@ -6,7 +6,7 @@ The key points for this project were to develop an educational game for the audi
 
 ## The Game
 
-The Game idea is top-down view Prison Break. In the game, the player has to move around with the character Freddy The Bear from one room to another. However, to complete the game player has to answer the internet-related questions by accessing them via terminals around the map. Questions are in English and Dutch languages.  
+The Game idea is top-down view Prison Break. In the game, the player has to move around with the character Freddy The Bear from one room to another. However, to complete the game player has to answer the internet-safety related questions by accessing them via terminals around the map. Questions are in English and Dutch languages.  
 
 ## Game Control
 
